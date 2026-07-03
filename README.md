@@ -1,3 +1,5 @@
+Replace the README with this version (without the Installation section):
+
 # AI Hand Gesture Control System
 
 ## Overview
@@ -140,4 +142,4 @@ Performance comparison is provided using confusion matrices and classification m
 
 ## Results
 
-The system successfully recognizes hand gestures in real time and converts them into computer actions, enabling an efficient, touch-free, and interactive user experience.
+The system successfully recognizes hand gestures in real time and converts them into computer actions, enabling an efficient, touch-free, and interactive user experience
